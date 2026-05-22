@@ -74,5 +74,6 @@ Com os módulos de serviços mapeados e isolados logicamente, o próximo desafio
 
 * [Voltar para a Página Inicial](../README.md)
 
-* [Avançar para o Capítulo 03:](./03_network_security.md) 
-    * *Segurança de Rede & Cloudflare Tunnels*
+* [Avançar para o Capítulo 03: Segurança de Rede & Cloudflare Tunnels](03_network_security.md)
+    
+---

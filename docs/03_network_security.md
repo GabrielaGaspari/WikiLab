@@ -43,4 +43,7 @@ Como os módulos do Docker Compose foram desacoplados por contexto, a segurança
 Com a camada de segurança de borda estabelecida, o próximo passo é consolidar os procedimentos operacionais e comandos úteis de suporte.
 
 * [Voltar para a Página Inicial](../README.md)
-* [Avançar para o Capítulo 04: Troubleshooting & Dicas de Sufoco](./04_troubleshooting.md)
+
+* [Avançar para o Capítulo 04: Troubleshooting & Dicas de Sufoco](04_troubleshooting.md)
+
+---

@@ -10,7 +10,6 @@ Toda a infraestrutura foi projetada para ser portátil, resiliente e segura, rod
 
 Navegue pelas seções da documentação para entender a arquitetura ou replicar o laboratório:
 
-* [🏠 Introduction](./README.md)
 * [🚀 Getting Started](./docs/01_getting_started.md)
     * *Instalação do Docker, setup do Ubuntu Server, rede externa e árvore de diretórios.*
 * [📦 Services & Apps Stack](./docs/02_services_stack.md)

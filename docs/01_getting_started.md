@@ -148,9 +148,8 @@ nano .env
 
 Com o sistema operacional limpo, armazenamento mapeado, rede criada e as variáveis de ambiente blindadas, a fundação está concluída.
 
-* [Voltar para a Página Inicial](./README.md)
+* [Voltar para a Página Inicial](../README.md)
 
-* [Avançar para o Capítulo 02:](./docs/02_services_stack.md) 
-    * *Detalhes da Stack de Serviços para analisar o mapeamento do Docker Compose para cada aplicação.*
+* [Avançar para o Capítulo 02: Detalhes da Stack de Serviços](02_services_stack.md)
 
 ---

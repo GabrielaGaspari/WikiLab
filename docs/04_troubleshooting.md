@@ -211,3 +211,5 @@ sudo smartctl -l selfTest /dev/sda
 Com os guias de sustentação documentados, a gerência operacional do Homelab está protegida contra incidentes comuns de permissão e infraestrutura.
 
 * [Voltar para a Página Inicial](../README.md)
+
+---
