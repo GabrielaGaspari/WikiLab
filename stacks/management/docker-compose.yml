@@ -1,0 +1,64 @@
+services:
+  homepage:
+    image: ghcr.io/gethomepage/homepage:latest
+    container_name: homepage
+    restart: unless-stopped
+    user: "1000:1000"
+    group_add:
+      - "983"
+    ports:
+      - 3000:3000
+    volumes:
+      - /mnt/dados/homelab/homepage/config:/app/config
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - /:/sistema:ro
+      - /mnt/dados:/dados:ro
+    environment:
+      - TZ=${TZ}
+      - PUID=1000
+      - PGID=1000
+      - HOMEPAGE_ALLOWED_HOSTS=${HOMEPAGE_ALLOWED_HOSTS}
+    networks:
+      - homelab-network
+
+  portainer:
+    image: portainer/portainer-ce:latest
+    container_name: portainer
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /mnt/dados/homelab/portainer:/data
+    ports:
+      - 9000:9000
+    networks:
+      - homelab-network
+
+  scrutiny:
+    image: ghcr.io/analogj/scrutiny:master-omnibus
+    container_name: scrutiny
+    restart: unless-stopped
+    privileged: true
+    ports:
+      - 8686:8080
+    volumes:
+      - /run/udev:/run/udev:ro
+      - /mnt/dados/homelab/scrutiny:/opt/scrutiny/config
+    networks:
+      - homelab-network
+
+  uptime-kuma:
+    image: louislam/uptime-kuma:1
+    container_name: uptime-kuma
+    restart: unless-stopped
+    ports:
+      - 3001:3001
+    volumes:
+      - /mnt/dados/homelab/uptime-kuma/data:/app/data
+    networks:
+      - homelab-network
+
+networks:
+  homelab-network:
+    external: true
