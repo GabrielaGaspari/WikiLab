@@ -204,6 +204,26 @@ sudo smartctl -t short /dev/sda
 sudo smartctl -l selfTest /dev/sda
 ```
 
+### 🐳 5.8. Gerenciamento, Recursos e Logs de Contêineres
+Comandos agrupados essenciais para verificar rapidamente o status, monitorar a carga de hardware em tempo real e auditar o histórico de eventos da sua stack.
+
+```bash
+# Listar apenas os contêineres ativos e em execução no momento:
+docker ps
+
+# Listar absolutamente todos os contêineres (incluindo os parados ou com falha):
+docker container ls -a
+
+# Exibir o painel interativo de estatísticas (uso de CPU, Memória RAM e I/O de Rede):
+docker stats
+
+# Exibir todo o histórico de logs exportados pela saída padrão de um contêiner:
+docker logs <nome_do_container>
+
+# Acompanhar os logs em tempo real (prende o terminal e exibe as novas linhas geradas):
+docker logs -f <nome_do_container>
+```
+
 ---
 
 ## 🔄 Próximo Passo
