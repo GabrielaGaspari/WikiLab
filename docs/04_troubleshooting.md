@@ -102,7 +102,7 @@ sudo smartctl -A /dev/sda
 sudo smartctl -t short /dev/sda
 
 # Acompanhar o progresso e o resultado do teste de saúde
-sudo smartctl -l selfTest /dev/sda
+sudo smartctl -l selftest /dev/sda
 ```
 
 ### 🌐 1.5. Diagnóstico de Redes Inter-Container (Problemas na `homelab-network`)
