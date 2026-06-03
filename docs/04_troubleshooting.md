@@ -74,7 +74,7 @@ du -sh *
 docker system df
 
 # Limpeza Profunda e Segura de Todo o Ecossistema Docker (Imagens e Volumes Órfãos):
-docker system prune -a --volumes -y
+docker system prune -a -f
 ```
 
 ### 💾 1.4. Diagnóstico Físico e Saúde do Armazenamento (S.M.A.R.T.)
